@@ -48,4 +48,5 @@ On the published page, check that a round number appears and that **Visit FUSE**
 
 * The widget reads public results from ICP mainnet and refreshes while the page is open. No account, wallet, transfer, API key, domain registration, or bond is needed.
 * The displayed amount is the first recipient's published allocation, not a record of money withdrawn. Use **Verify results** for the official round results.
-* Embedding a widget does not register your website or earn an operator share. To build your own display from the API, follow the [quick start](../quickstart.md).
+* This results-only widget does not register your website or earn a share. The **partner widget** is a different embed with separate setup, domain verification, and server-side signing. See [How to earn with FUSE](../how-to-earn-with-fuse.md#set-up-a-partner-widget).
+* To build your own results display from the API, follow the [quick start](../quickstart.md).

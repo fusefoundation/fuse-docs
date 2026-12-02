@@ -16,9 +16,9 @@ No. A read-only site can call FUSE Root from its own frontend. To register for a
 
 The participant signs with their wallet. Your frontend presents the terms before asking for confirmation. The [OISY integration guide](oisy.md) shows how to connect, prepare a deposit, and check it afterward.
 
-## Does a link to the FUSE app earn my interface commission?
+## Does sharing a link to FUSE earn a commission?
 
-No. If the user makes a deposit through the official form, it is attributed to the default interface. For your own integration, use the exact `interface_id` and memo shown in your dashboard, and confirm that the site is active. See [how earnings are calculated](earnings.md).
+An ordinary link to FUSE does not earn a share. A personal referral link generated in [My interface](https://int.fuseprotocol.org/site) can earn a share on eligible attributed contributions used in completed draws. A verified partner widget is a separate option; a results-only widget does not earn a share. See [How to earn with FUSE](how-to-earn-with-fuse.md) and [how the share is calculated](earnings.md).
 
 ## Can I get the 100 ckUSDT bond back?
 

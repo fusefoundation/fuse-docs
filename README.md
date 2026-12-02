@@ -11,7 +11,7 @@ FUSE is a charity-focused lottery protocol on the Internet Computer. Use this gu
 
 [About FUSE](about.md) · [Costs and fees](costs.md) · [FAQ](faq.md)
 
-**For creators and publishers:** [How to earn with FUSE](how-to-earn-with-fuse.md).
+**For creators and publishers:** [Compare a referral link, a partner widget, and an independent interface](how-to-earn-with-fuse.md).
 
 ## Choose where to start
 

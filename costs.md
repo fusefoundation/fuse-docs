@@ -6,7 +6,7 @@ description: >-
 
 # Costs and fees
 
-You can read public FUSE data without paying FUSE or signing in. If you want to register a website and earn an operator share, the interface requires a **100 ckUSDT refundable bond**, domain verification, and activation. The bond is not a monthly subscription.
+You can read public FUSE data without paying FUSE or signing in. A personal referral link and a verified partner widget do not require a bond. An independent interface requires a **100 ckUSDT refundable bond**, domain verification, and activation. The bond is not a monthly subscription.
 
 | Item                           | What to expect                                                                                           |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------- |
@@ -21,6 +21,6 @@ The interface dashboard tracks eligibility. To recover the bond while keeping th
 
 ## What can the operator earn?
 
-On eligible real daily contributions attributed to the site, the operator receives **40% of the protocol fee**, equivalent to **4% of those contributions**. A wallet top-up does not itself earn a commission. See the [worked example](earnings.md).
+A referral link and a verified partner widget each receive **10% of the protocol fee** on their eligible attributed contributions. An active independent interface receives **40% of the protocol fee** on its eligible attributed contributions. A wallet top-up does not itself earn a share. See the [worked example](earnings.md).
 
 [Register your website](register.md) · [FAQ](faq.md)
