@@ -11,6 +11,18 @@ Start on the [official FUSE website](https://fuseprotocol.org/). You can see pub
 
 [Sign in](how-to-use-fuse.md#open-fuse-and-sign-in) · [Top up](how-to-use-fuse.md#fund-your-account-and-top-up) · [Find results and payouts](how-to-use-fuse.md#find-the-round-result-and-your-payouts) · [Withdraw](how-to-use-fuse.md#request-and-track-a-withdrawal)
 
+## Quick roadmap
+
+Already have ckUSDT on ICP in OISY? Start at step 4. To check a public draw without signing in or paying, skip to step 6.
+
+1. **Get ICP and open OISY.** Buy ICP on an exchange that supports withdrawals to the Internet Computer network. Open [OISY](https://oisy.com/) and sign in with Internet Identity.
+2. **Send ICP to your wallet.** In OISY, select **ICP** and copy the receiving address shown for that asset. On the exchange, select the **Internet Computer (ICP)** network. Do not copy a USDT address from another network.
+3. **Swap ICP for ckUSDT.** In [OISY Swap](https://docs.oisy.com/using-oisy-wallet/how-tos/swapping-tokens), select **ICP** as the token you pay and **ckUSDT on ICP** as the token you receive, if that pair is available. Review the quote and leave enough ckUSDT for the FUSE top-up and its ledger fee.
+4. **Open FUSE and sign in.** Go to [fuseprotocol.org](https://fuseprotocol.org/), open the app, and select **My account**. Use **OISY** with the same account you just funded. Use the language selector if needed.
+5. **Top up FUSE separately.** Under **Your contribution to the protocol**, select **Top up the protocol**, review the amount and fee, then confirm. Check that the prepayment appears in FUSE. Funding OISY alone does not top up FUSE. Participation costs **0.10 ckUSDT per day**, plus the transfer fee when you top up. Prepayment is non-refundable.
+6. **Check the draw and your payout history.** Open [Distribution results](https://app.fuseprotocol.org/app#tour-section) for public results. To see your own available winnings and transfer history, use **My account** and look under **My payments** for withdrawal requests.
+7. **Withdraw available winnings.** In **My account**, choose a ckUSDT receiving account on ICP, review the recipient, fee, and net amount, then confirm. Track the request in **My payments**.
+
 {% hint style="info" %}
 The public screens below are cropped screenshots. The signed-in payment screens are labeled illustrations: they contain no real account or transaction data.
 {% endhint %}
